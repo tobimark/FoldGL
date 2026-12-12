@@ -7,6 +7,7 @@ const $ = (q) => document.querySelector(q),
 const seed = results.summary.seed,
   variants = [...new Map(results.variants.map((x) => [x.compact, x])).values()]
 const space = variants.find((x) => x.position === 26 && x.byte === 32)
+const studioPath = $('#studio').getAttribute('href')
 const host = location.hostname.match(/^([\w-]+)\.github\.io$/i),
   root = location.pathname.split('/')[1]
 if (host && root && root !== 'launch') {
@@ -47,7 +48,7 @@ function load(entry, tour = -1) {
   const mark = document.createElement('mark')
   mark.textContent = current[caret] === ' ' ? '␣' : current[caret]
   $('#code').replaceChildren(current.slice(0, caret), mark, current.slice(caret + 1))
-  $('#studio').href = '../index.html#' + encode(recipe)
+  $('#studio').href = studioPath + '#' + encode(recipe)
   const after = current === space.raw
   $('#toggle span').textContent = entry ? 'Restore original' : 'Swap one byte'
   $('#caption').textContent =
