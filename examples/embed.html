@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FoldGL · A single script</title>
+<style>
+  body { margin: 0; background: #0d0d0f }
+  canvas { width: 100%; height: 100dvh; display: block }
+</style>
+<canvas id="art" aria-label="Animated sculpture made of folded blades"></canvas>
+<script src="../dist/player.js"></script>
+<script>
+  const stopArt = FoldGL.play(document.getElementById('art'), { form: 'fold' })
+</script>
+</html>

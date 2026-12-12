@@ -1,0 +1,24 @@
+name: Bug report
+description: Help us reproduce a problem in Studio, the CLI or the renderer.
+title: "[Bug] "
+body:
+  - type: textarea
+    id: steps
+    attributes:
+      label: What happened?
+      description: Describe the steps, what you expected and what you saw. Include any relevant error message.
+    validations:
+      required: true
+  - type: textarea
+    id: recipe
+    attributes:
+      label: Smallest failing recipe or code
+      description: Paste a minimal example if you have one. Remove any private data.
+      render: js
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Include your OS, browser or Node version, and GPU if relevant.
+    validations:
+      required: true

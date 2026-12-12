@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One space. 94,752 fewer triangles. • FoldGL</title>
+<meta name="description" content="Try all 30 unique recipes from 9,435 one-byte substitutions. A live WebGL 2 experiment by FoldGL.">
+<meta name="theme-color" content="#0e0e10">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Cpath fill='%23ff592a' d='M1 13 11 2h24L25 13zm0 10 7-8h17l-7 8zm0 11 7-9h9l-7 9z'/%3E%3C/svg%3E">
+<!-- FONT -->
+<style>
+@font-face{font-family:Manrope;font-weight:200 800;src:url(FONTFILE)}
+:root{color-scheme:dark;--a:#ff6330;--mute:#aaa9ad;--mono:'SFMono-Regular',Consolas,'Liberation Mono',monospace;--rule:#ffffff24;--gutter:clamp(28px,5vw,110px)}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;color:#f8f7f6;background:radial-gradient(ellipse at 74% 40%,#282020 0%,#181719 30%,#0a0b0d 78%) fixed;font:500 16px Manrope,Arial,sans-serif}
+a,button{font:inherit;text-decoration:none;background:none;border:0;color:inherit;padding:0;cursor:pointer;transition:opacity .15s,background .15s;white-space:nowrap}
+a:hover,button:hover{opacity:.79}
+:focus-visible{outline:2px solid var(--a);outline-offset:3px}
+body>div{max-width:1840px;margin:auto;padding:0 var(--gutter);min-height:100svh;display:flex;flex-direction:column}
+header,footer,.brand,.links,.row,.actions{display:flex;align-items:center}
+header,footer,.row{justify-content:space-between}
+header{height:clamp(85px,12vh,135px)}
+.brand{font-size:29px;font-weight:800;letter-spacing:-1.6px;gap:10px}
+.brand svg{height:34px;width:35px;color:var(--a)}
+.brand span{margin-left:10px;padding-left:19px;border-left:1px solid #ffffff3d;font:13px var(--mono);letter-spacing:1.6px;color:#c1bfc0;line-height:20px}
+.links,.actions{gap:26px;font-size:14px;font-weight:650}
+.pill,dialog a{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:1px solid var(--rule);border-radius:40px;padding:11px 20px}
+.pill svg{height:16px;width:16px}
+#repo{border-radius:24px;color:#101013;background:#eee;font-weight:700;padding:10px 20px}
+main{display:grid;grid-template-columns:46% 54%;align-items:center;flex:1}
+.copy{position:relative;z-index:1}
+h1{font-size:clamp(54px,min(6.23vw,10vh),112px);font-weight:750;line-height:1.015;letter-spacing:-.063em;margin:0 0 .45em}
+strong{font-weight:inherit;color:var(--a)}
+#snippet{display:inline-flex;align-items:center;gap:15px;margin-bottom:20px}
+code,.mono{font-family:var(--mono)}
+code{font-size:clamp(14px,1.32vw,23px);color:#e0e0e3;letter-spacing:-.025em;white-space:pre}
+mark{font-weight:bold;background:var(--a);color:#100f11;border-radius:4px;padding:2px;display:inline-block;text-align:center;min-width:.87em}
+#copy{color:#bababc;display:flex;padding:5px}
+#copy svg{height:18px;width:18px}
+p{font-size:16px;line-height:1.62;color:#b1b1b6}
+#caption{margin:0 0 30px;max-width:27em;font-size:clamp(14px,1.15vw,19px)}
+#toggle{display:inline-flex;align-items:center;gap:22px;border-radius:12px;background:#fcfbf8;color:#101011;font-size:16px;font-weight:750;padding:15px 20px}
+#toggle kbd{font:12px var(--mono);border:1px solid #0004;border-bottom:3px solid #0004;border-radius:5px;padding:3px 12px}
+#proof{color:#c6c6ca}
+figure{margin:0;position:relative;display:grid;justify-items:center;align-content:center}
+canvas{width:min(50vw,70svh,860px);height:min(50vw,70svh,860px);display:block;touch-action:manipulation;cursor:pointer}
+figcaption{font:13px var(--mono);display:flex;gap:12px;align-items:center;color:#bcbabe;margin:12px 0 0}
+#stat{color:#f5f4f4}
+.sep{color:#686466}
+#pause{margin-right:4px;font-size:13px;letter-spacing:-1px;width:34px;height:34px;border:1px solid var(--rule);border-radius:50%;color:#eaeaea;line-height:1}
+footer{border-top:1px solid var(--rule);min-height:clamp(88px,13vh,135px);margin-top:24px;gap:20px}
+#data{color:#a7a5a9;font:clamp(12px,1.04vw,16px) var(--mono);display:flex;gap:12px;align-items:center}
+#data b{color:#fff;font-weight:500}#data i{font-style:normal;color:#706b6a}
+#explore{color:#fff;font-size:15px;font-weight:650}
+#explore span{color:var(--a);margin-left:12px;font-size:22px;vertical-align:-1px}
+#browse{gap:15px;align-items:center;display:flex}
+#browse button:not(#back),#close{border-radius:40px;border:1px solid var(--rule);height:40px;width:40px;font-size:19px}
+#back{font-size:14px;color:#c7c7c8;margin-right:15px}
+#page{font:14px var(--mono)}
+dialog{background:#19191c;color:#fff;border:1px solid var(--rule);border-radius:19px;max-width:min(550px,94vw);padding:30px}
+dialog h2{margin:0;font-size:25px;letter-spacing:-1px}
+dialog p{font-size:15px}
+dialog a{font-size:14px}
+dialog .links{gap:12px;flex-wrap:wrap}
+dialog::backdrop{background:#0009;backdrop-filter:blur(8px)}
+#toast{position:fixed;bottom:15px;left:50%;transform:translateX(-50%);font-size:14px;border:1px solid var(--rule);background:#222226;padding:10px 14px;border-radius:12px}
+#error{color:var(--mute);padding:40px}
+@media(max-width:1000px){.actions{gap:14px}.links{gap:16px}#toggle{gap:12px;font-size:15px}#caption{max-width:23em}#snippet{gap:7px}.brand{font-size:24px}.brand svg{height:27px;width:28px}#data{gap:7px}.brand span{margin-left:4px;padding-left:14px;font-size:12px}}
+@media(max-width:800px){
+body{background:radial-gradient(ellipse at 50% 30%,#2a2020 0%,#161517 39%,#0b0c0e 83%) fixed}
+:root{--gutter:5vw}
+header{height:68px}.brand{font-size:23px;gap:7px}.brand svg{width:26px}.brand span{font-size:10px;letter-spacing:1px;padding-left:10px}
+header .links{gap:10px;font-size:12px}.pill,#repo{padding:9px 13px}.pill svg{height:12px;width:12px}
+main{display:flex;flex-direction:column;justify-content:center;text-align:center}
+figure{order:-1}
+canvas{width:min(84vw,44svh);height:min(84vw,44svh)}
+figcaption{margin:1px 0 20px;font-size:12px;gap:8px}#pause{width:30px;height:30px}
+h1{font-size:clamp(35px,min(9.2vw,6.6vh),53px);letter-spacing:-.053em;margin:0 0 .45em}h1 strong:after{content:'';display:block}h1 br{display:none}
+#snippet{gap:4px;margin-bottom:7px}code{font-size:clamp(10px,3.54vw,17px)}
+#caption{font-size:13px;margin:0 auto 15px;max-width:28em}#toggle{padding:12px 17px}
+.actions{justify-content:center;gap:20px}footer{min-height:86px;flex-direction:column;justify-content:center;padding:15px 0;gap:8px;margin-top:22px}
+#data{font-size:clamp(10px,2.77vw,14px)}#explore{font-size:14px}
+#browse{gap:10px}#back{font-size:12px;margin:0}#page{font-size:12px}
+}
+@media(max-width:540px){.brand span{display:none}header .links{gap:8px}.pill{gap:5px}dialog{padding:20px}}
+</style></head>
+<body><div>
+<header><div class="brand"><svg viewBox="0 0 37 36" fill="currentColor"><path d="M1 13 11 2h25L26 13zm0 10 7-8h17l-7 8zm0 11 7-9h9l-7 9z"/></svg>FoldGL <span>ONE BYTE</span></div>
+<div class="links"><a id="studio" class="pill" href="../index.html">Remix in Studio <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 13 13 3M4 3h9v9"/></svg></a><a id="repo" hidden>GitHub ↗</a></div></header>
+<main><section class="copy">
+<h1><strong>One space.</strong><br>94,752 fewer<br> triangles.</h1>
+<div id="snippet"><code id="code"></code><button id="copy" aria-label="Copy exact JSON" title="Copy exact JSON"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M16 5V3H4a1 1 0 0 0-1 1v12h2"/></svg></button></div>
+<p id="caption" aria-live="polite"></p>
+<div class="actions"><button id="toggle"><span>Swap one byte</span><kbd>Space</kbd></button><button id="proof">How it works</button></div>
+</section>
+<figure><canvas aria-label="Animated sculpture. Click to switch versions."></canvas><div id="error" hidden>WebGL 2 is unavailable. You can still explore the recipes.</div>
+<figcaption><button id="pause" aria-label="Pause animation">Ⅱ</button><span id="stat"></span><span class="sep">/</span> 1 draw call</figcaption></figure>
+</main>
+<footer><div id="data"><span><b>9,435</b> edits</span> <i>→</i> <span><b>36</b> valid</span> <i>→</i> <span><b>30</b> unique recipes</span></div>
+<button id="explore">Explore all 30 <span>→</span></button>
+<div id="browse" hidden><button id="back">End tour</button><button id="prev" aria-label="Previous variant">←</button><span id="page"></span><button id="next" aria-label="Next variant">→</button></div>
+</footer></div>
+<dialog><div class="row"><h2>Every byte, every value</h2><button id="close" aria-label="Close">×</button></div>
+<p>The 37-byte input tells FoldGL how to generate a sculpture. The separate player supplies geometry, motion and shading.</p>
+<p>Replace byte 26, the last digit of 156, with ASCII space (0x20). JSON reads 15 followed by whitespace. Each blade submits 672 triangles, so removing 141 blades cuts the count by 94,752 per frame. The animation changes shape.</p>
+<p>We tried 255 alternatives at each of 37 positions. Of the 9,435 replacements, 36 pass UTF-8 decoding, JSON parsing and FoldGL validation. Several whitespace edits mean the same thing. Re-serializing leaves 30 recipes, excluding the original.</p>
+<p>The highlighted ␣ stands for a literal space. Copy keeps it. Studio normalizes whitespace. Triangle counts precede GPU culling.</p>
+<p>To reproduce the results, download the full FoldGL repository and run <code>node launch/one-byte.mjs</code> from its root. The script imports the engine source.</p>
+<div class="links"><a href="one-byte.mjs" download>Script source ↓</a><a href="results.json" download>Raw results ↓</a></div></dialog>
+<output id="toast" hidden></output>
+<script>/* APPLICATION */</script>
+</body></html>

@@ -1,0 +1,17 @@
+# FoldGL
+
+Return one valid JSON recipe only. Preserve fields the user did not ask to change. Omit unspecified fields for defaults. No comments, markdown, code, URLs or extra keys.
+
+Use one form object or {"layers":[...]} with 1 to 6 form objects. Only the root may also have speed (-4 to 4, default 1, 0 freezes) and view [yaw,pitch,zoom] (radians -12 to 12, zoom 0.25 to 3, default [0,0,1]).
+
+Each object requires form. Choose one name. Parentheses give maximum count.
+fold (320) twisted blades, bloom (850) petals, knot (360) looped disks, tide (4096) wave grid, orbit (48) rings, dust (12000) particles, box/sphere/cylinder/torus (1 each).
+
+Optional form fields
+- count integer from 1 to maximum. twist integer -12 to 12. depth and metal 0 to 1. color and accent "#RRGGBB". Primitives ignore twist, depth and accent.
+- position, rotation (radians), spin (radians/second) are [x,y,z] with components -12 to 12, default [0,0,0]. scale is [x,y,z] with components 0.01 to 8, default [1,1,1]. Y is up.
+
+Example
+{"layers":[{"form":"fold","twist":3},{"form":"sphere","scale":[0.24,0.24,0.24],"color":"#fff7dd"}],"view":[0.2,0.4,1]}
+
+If shell access is available, validate from the repository root with node scripts/fold.mjs check - using JSON on stdin. Fix errors before replying. See docs/RECIPES.md for all defaults.

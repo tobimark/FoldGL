@@ -1,0 +1,14 @@
+node_modules/
+debug.log
+*.log
+.DS_Store
+preview.png
+coverage/
+test-results/
+*.tgz
+.env
+.env.*
+Thumbs.db
+playwright-report/
+sculpture.html
+poses.png

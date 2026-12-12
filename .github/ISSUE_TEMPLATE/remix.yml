@@ -1,0 +1,25 @@
+name: "128-byte remix"
+description: Share a tiny sculpture other people can replay in FoldGL.
+title: "[Remix] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Open your scene in Studio. Use **Code → Copy JSON** and **Share → Save PNG**.
+        Studio shows the compact byte count. Aim for 128 bytes or fewer.
+  - type: textarea
+    id: recipe
+    attributes:
+      label: Recipe
+      description: Paste your JSON here. Everyone should be able to run it in Studio.
+      render: json
+      placeholder: '{"form":"dust"}'
+    validations:
+      required: true
+  - type: textarea
+    id: image
+    attributes:
+      label: Preview
+      description: Drop your PNG here. Credit the original if you remixed another recipe.
+    validations:
+      required: true

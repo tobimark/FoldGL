@@ -1,0 +1,35 @@
+{
+  "name": "foldgl",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "A tiny WebGL 2 engine for animated 3D you can copy and paste as JSON.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tobimark/FoldGL.git"
+  },
+  "bugs": "https://github.com/tobimark/FoldGL/issues",
+  "homepage": "https://github.com/tobimark/FoldGL#readme",
+  "keywords": ["webgl2", "3d", "generative-art", "instancing", "creative-coding"],
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {"types": "./src/index.d.ts", "default": "./src/index.js"},
+    "./score": {"types": "./src/score.d.ts", "default": "./src/score.js"}
+  },
+  "files": ["src", "dist", "scripts/fold.mjs", "docs/RECIPES.md", "docs/API.md", "examples", "llms.txt"],
+  "bin": {"foldgl": "./scripts/fold.mjs"},
+  "scripts": {
+    "build": "node scripts/build.mjs && node launch/build.mjs",
+    "test": "node --test test/*.test.js",
+    "test:browser": "node scripts/check.mjs",
+    "preview": "node scripts/preview.mjs",
+    "thumbs": "node scripts/thumbs.mjs",
+    "size": "node scripts/build.mjs",
+    "start": "node scripts/serve.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "playwright": "1.64.1"
+  },
+  "engines": {"node": ">=22"}
+}

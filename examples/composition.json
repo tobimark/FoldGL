@@ -1,0 +1,31 @@
+{
+  "layers": [
+    {
+      "form": "knot",
+      "count": 270,
+      "twist": 5,
+      "depth": 0.92,
+      "color": "#0943aa",
+      "accent": "#fff7db",
+      "metal": 0.45,
+      "spin": [0, 0, 0.13]
+    },
+    {
+      "form": "sphere",
+      "scale": [0.33, 0.33, 0.33],
+      "color": "#ff5100",
+      "metal": 0.4
+    },
+    {
+      "form": "dust",
+      "count": 2600,
+      "depth": 0.48,
+      "color": "#ff5f05",
+      "accent": "#ffcf73",
+      "metal": 0.32,
+      "scale": [0.45, 0.45, 0.45]
+    }
+  ],
+  "view": [-0.2, 0.3, 1.13],
+  "speed": 0.6
+}

@@ -1,0 +1,24 @@
+name: Check FoldGL
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - name: Check that the committed One Byte page matches the build
+        run: git diff --exit-code --stat -- launch/index.html
+      - name: Test engine, CLI and all 9,435 one-byte substitutions
+        run: npm test
+      - run: npx playwright install --with-deps chromium
+      - name: Test offline Studio, exports and all 30 One Byte recipes
+        run: npm run test:browser
+      - run: npm ci --prefix bench
+      - run: node bench/measure.mjs --smoke

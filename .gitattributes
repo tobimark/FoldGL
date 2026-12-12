@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.webp binary
+*.woff2 binary
+*.png binary
+*.jpg binary
+index.html linguist-generated=true
+launch/index.html linguist-generated=true
+dist/*.js linguist-generated=true

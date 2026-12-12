@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b0c0e">
+<title>FoldGL — Kinetic studies</title>
+<meta name="description" content="Six kinetic sculptures in WebGL 2. Edit a tiny JSON recipe, then share it in a link.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Cpath fill='%23ff592a' d='M1 13 11 2h24L25 13zm0 10 7-8h17l-7 8zm0 11 7-9h9l-7 9z'/%3E%3C/svg%3E">
+<style>/* STYLE */</style>
+<!-- FONT -->
+</head>
+<body>
+<main id="stage">
+  <div id="halo"></div>
+  <div id="plane"><canvas id="art" tabindex="0" aria-label="Interactive 3D sculpture. Drag to rotate and scroll to zoom."></canvas></div>
+  <header>
+    <div class="brand">
+      <svg viewBox="0 0 37 36" width="36" height="36" fill="currentColor" aria-hidden="true"><path d="M1 13 11 2h25L26 13zm0 10 7-8h17l-7 8zm0 11 7-9h9l-7 9z"/></svg>FoldGL
+    </div>
+    <button id="weight" data-open="guide" title="What's included in this number?"></button>
+    <nav>
+      <button data-open="guide" class="guideBtn" aria-label="Guide"><i data-icon="book"></i><span>Guide</span></button>
+      <button data-open="code"><i data-icon="code"></i><span>Code</span></button>
+      <button data-open="share" class="white"><i data-icon="share"></i><span>Share</span></button>
+    </nav>
+  </header>
+  <div class="mark m1"></div><div class="mark m2"></div><div class="mark m3"></div><div class="mark m4"></div>
+  <button class="arrow left" id="prev" aria-label="Previous scene" title="Previous scene (←)"><i data-icon="left"></i></button>
+  <button class="arrow right" id="next" aria-label="Next scene" title="Next scene (→)"><i data-icon="right"></i></button>
+  <button id="home" hidden><i data-icon="reset"></i>Reset view</button>
+  <footer>
+    <div class="caption" aria-live="polite">
+      <div id="number"></div><h1></h1>
+      <div id="stats"></div>
+    </div>
+    <div id="thumbs" role="group" aria-label="Scenes"></div>
+    <div class="tools" role="group" aria-label="Viewport controls">
+      <button id="toggle" aria-label="Pause"></button>
+      <button data-open="tune" aria-label="Adjust scene" title="Adjust scene (T)"><i data-icon="tune"></i></button>
+      <button id="photo" aria-label="Save PNG" title="Save PNG (S)"><i data-icon="camera"></i></button>
+      <button id="full" aria-label="Fullscreen" title="Fullscreen (F)"><i data-icon="full"></i></button>
+    </div>
+  </footer>
+  <div id="hint"><i data-icon="orbit"></i>Drag to rotate</div>
+  <button id="return" hidden aria-label="Exit focus mode" title="Exit focus mode (F)"><i data-icon="shrink"></i></button>
+</main>
+<aside id="panel" hidden role="dialog" aria-labelledby="panelTitle">
+  <div class="row"><h2 id="panelTitle"></h2>
+  <button class="close" aria-label="Close panel" title="Close (Esc)"><i data-icon="close"></i></button></div>
+  <div id="content"></div>
+</aside>
+<div id="toast" role="status" hidden></div>
+<div id="failure" hidden></div>
+<script>/* SCRIPT */</script>
+</body></html>

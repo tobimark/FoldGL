@@ -1,0 +1,309 @@
+{
+  "summary": {
+    "seed": "{\"form\":\"fold\",\"count\":156,\"twist\":3}",
+    "seedBytes": 37,
+    "seedCalls": 1,
+    "seedTriangles": 104832,
+    "substitutions": 9435,
+    "validVariants": 36,
+    "uniqueRecipes": 30,
+    "editablePositions": [
+      24,
+      25,
+      26,
+      36
+    ],
+    "minTriangles": 10080,
+    "maxTriangles": 172032
+  },
+  "variants": [
+    {
+      "position": 24,
+      "byte": 9,
+      "raw": "{\"form\":\"fold\",\"count\":\t56,\"twist\":3}",
+      "compact": "{\"form\":\"fold\",\"count\":56,\"twist\":3}",
+      "calls": 1,
+      "triangles": 37632
+    },
+    {
+      "position": 24,
+      "byte": 10,
+      "raw": "{\"form\":\"fold\",\"count\":\n56,\"twist\":3}",
+      "compact": "{\"form\":\"fold\",\"count\":56,\"twist\":3}",
+      "calls": 1,
+      "triangles": 37632
+    },
+    {
+      "position": 24,
+      "byte": 13,
+      "raw": "{\"form\":\"fold\",\"count\":\r56,\"twist\":3}",
+      "compact": "{\"form\":\"fold\",\"count\":56,\"twist\":3}",
+      "calls": 1,
+      "triangles": 37632
+    },
+    {
+      "position": 24,
+      "byte": 32,
+      "raw": "{\"form\":\"fold\",\"count\": 56,\"twist\":3}",
+      "compact": "{\"form\":\"fold\",\"count\":56,\"twist\":3}",
+      "calls": 1,
+      "triangles": 37632
+    },
+    {
+      "position": 24,
+      "byte": 50,
+      "raw": "{\"form\":\"fold\",\"count\":256,\"twist\":3}",
+      "compact": "{\"form\":\"fold\",\"count\":256,\"twist\":3}",
+      "calls": 1,
+      "triangles": 172032
+    },
+    {
+      "position": 25,
+      "byte": 48,
+      "raw": "{\"form\":\"fold\",\"count\":106,\"twist\":3}",
+      "compact": "{\"form\":\"fold\",\"count\":106,\"twist\":3}",
+      "calls": 1,
+      "triangles": 71232
+    },
+    {
+      "position": 25,
+      "byte": 49,
+      "raw": "{\"form\":\"fold\",\"count\":116,\"twist\":3}",
+      "compact": "{\"form\":\"fold\",\"count\":116,\"twist\":3}",
+      "calls": 1,
+      "triangles": 77952
+    },
+    {
+      "position": 25,
+      "byte": 50,
+      "raw": "{\"form\":\"fold\",\"count\":126,\"twist\":3}",
+      "compact": "{\"form\":\"fold\",\"count\":126,\"twist\":3}",
+      "calls": 1,
+      "triangles": 84672
+    },
+    {
+      "position": 25,
+      "byte": 51,
+      "raw": "{\"form\":\"fold\",\"count\":136,\"twist\":3}",
+      "compact": "{\"form\":\"fold\",\"count\":136,\"twist\":3}",
+      "calls": 1,
+      "triangles": 91392
+    },
+    {
+      "position": 25,
+      "byte": 52,
+      "raw": "{\"form\":\"fold\",\"count\":146,\"twist\":3}",
+      "compact": "{\"form\":\"fold\",\"count\":146,\"twist\":3}",
+      "calls": 1,
+      "triangles": 98112
+    },
+    {
+      "position": 25,
+      "byte": 54,
+      "raw": "{\"form\":\"fold\",\"count\":166,\"twist\":3}",
+      "compact": "{\"form\":\"fold\",\"count\":166,\"twist\":3}",
+      "calls": 1,
+      "triangles": 111552
+    },
+    {
+      "position": 25,
+      "byte": 55,
+      "raw": "{\"form\":\"fold\",\"count\":176,\"twist\":3}",
+      "compact": "{\"form\":\"fold\",\"count\":176,\"twist\":3}",
+      "calls": 1,
+      "triangles": 118272
+    },
+    {
+      "position": 25,
+      "byte": 56,
+      "raw": "{\"form\":\"fold\",\"count\":186,\"twist\":3}",
+      "compact": "{\"form\":\"fold\",\"count\":186,\"twist\":3}",
+      "calls": 1,
+      "triangles": 124992
+    },
+    {
+      "position": 25,
+      "byte": 57,
+      "raw": "{\"form\":\"fold\",\"count\":196,\"twist\":3}",
+      "compact": "{\"form\":\"fold\",\"count\":196,\"twist\":3}",
+      "calls": 1,
+      "triangles": 131712
+    },
+    {
+      "position": 26,
+      "byte": 9,
+      "raw": "{\"form\":\"fold\",\"count\":15\t,\"twist\":3}",
+      "compact": "{\"form\":\"fold\",\"count\":15,\"twist\":3}",
+      "calls": 1,
+      "triangles": 10080
+    },
+    {
+      "position": 26,
+      "byte": 10,
+      "raw": "{\"form\":\"fold\",\"count\":15\n,\"twist\":3}",
+      "compact": "{\"form\":\"fold\",\"count\":15,\"twist\":3}",
+      "calls": 1,
+      "triangles": 10080
+    },
+    {
+      "position": 26,
+      "byte": 13,
+      "raw": "{\"form\":\"fold\",\"count\":15\r,\"twist\":3}",
+      "compact": "{\"form\":\"fold\",\"count\":15,\"twist\":3}",
+      "calls": 1,
+      "triangles": 10080
+    },
+    {
+      "position": 26,
+      "byte": 32,
+      "raw": "{\"form\":\"fold\",\"count\":15 ,\"twist\":3}",
+      "compact": "{\"form\":\"fold\",\"count\":15,\"twist\":3}",
+      "calls": 1,
+      "triangles": 10080
+    },
+    {
+      "position": 26,
+      "byte": 48,
+      "raw": "{\"form\":\"fold\",\"count\":150,\"twist\":3}",
+      "compact": "{\"form\":\"fold\",\"count\":150,\"twist\":3}",
+      "calls": 1,
+      "triangles": 100800
+    },
+    {
+      "position": 26,
+      "byte": 49,
+      "raw": "{\"form\":\"fold\",\"count\":151,\"twist\":3}",
+      "compact": "{\"form\":\"fold\",\"count\":151,\"twist\":3}",
+      "calls": 1,
+      "triangles": 101472
+    },
+    {
+      "position": 26,
+      "byte": 50,
+      "raw": "{\"form\":\"fold\",\"count\":152,\"twist\":3}",
+      "compact": "{\"form\":\"fold\",\"count\":152,\"twist\":3}",
+      "calls": 1,
+      "triangles": 102144
+    },
+    {
+      "position": 26,
+      "byte": 51,
+      "raw": "{\"form\":\"fold\",\"count\":153,\"twist\":3}",
+      "compact": "{\"form\":\"fold\",\"count\":153,\"twist\":3}",
+      "calls": 1,
+      "triangles": 102816
+    },
+    {
+      "position": 26,
+      "byte": 52,
+      "raw": "{\"form\":\"fold\",\"count\":154,\"twist\":3}",
+      "compact": "{\"form\":\"fold\",\"count\":154,\"twist\":3}",
+      "calls": 1,
+      "triangles": 103488
+    },
+    {
+      "position": 26,
+      "byte": 53,
+      "raw": "{\"form\":\"fold\",\"count\":155,\"twist\":3}",
+      "compact": "{\"form\":\"fold\",\"count\":155,\"twist\":3}",
+      "calls": 1,
+      "triangles": 104160
+    },
+    {
+      "position": 26,
+      "byte": 55,
+      "raw": "{\"form\":\"fold\",\"count\":157,\"twist\":3}",
+      "compact": "{\"form\":\"fold\",\"count\":157,\"twist\":3}",
+      "calls": 1,
+      "triangles": 105504
+    },
+    {
+      "position": 26,
+      "byte": 56,
+      "raw": "{\"form\":\"fold\",\"count\":158,\"twist\":3}",
+      "compact": "{\"form\":\"fold\",\"count\":158,\"twist\":3}",
+      "calls": 1,
+      "triangles": 106176
+    },
+    {
+      "position": 26,
+      "byte": 57,
+      "raw": "{\"form\":\"fold\",\"count\":159,\"twist\":3}",
+      "compact": "{\"form\":\"fold\",\"count\":159,\"twist\":3}",
+      "calls": 1,
+      "triangles": 106848
+    },
+    {
+      "position": 36,
+      "byte": 48,
+      "raw": "{\"form\":\"fold\",\"count\":156,\"twist\":0}",
+      "compact": "{\"form\":\"fold\",\"count\":156,\"twist\":0}",
+      "calls": 1,
+      "triangles": 104832
+    },
+    {
+      "position": 36,
+      "byte": 49,
+      "raw": "{\"form\":\"fold\",\"count\":156,\"twist\":1}",
+      "compact": "{\"form\":\"fold\",\"count\":156,\"twist\":1}",
+      "calls": 1,
+      "triangles": 104832
+    },
+    {
+      "position": 36,
+      "byte": 50,
+      "raw": "{\"form\":\"fold\",\"count\":156,\"twist\":2}",
+      "compact": "{\"form\":\"fold\",\"count\":156,\"twist\":2}",
+      "calls": 1,
+      "triangles": 104832
+    },
+    {
+      "position": 36,
+      "byte": 52,
+      "raw": "{\"form\":\"fold\",\"count\":156,\"twist\":4}",
+      "compact": "{\"form\":\"fold\",\"count\":156,\"twist\":4}",
+      "calls": 1,
+      "triangles": 104832
+    },
+    {
+      "position": 36,
+      "byte": 53,
+      "raw": "{\"form\":\"fold\",\"count\":156,\"twist\":5}",
+      "compact": "{\"form\":\"fold\",\"count\":156,\"twist\":5}",
+      "calls": 1,
+      "triangles": 104832
+    },
+    {
+      "position": 36,
+      "byte": 54,
+      "raw": "{\"form\":\"fold\",\"count\":156,\"twist\":6}",
+      "compact": "{\"form\":\"fold\",\"count\":156,\"twist\":6}",
+      "calls": 1,
+      "triangles": 104832
+    },
+    {
+      "position": 36,
+      "byte": 55,
+      "raw": "{\"form\":\"fold\",\"count\":156,\"twist\":7}",
+      "compact": "{\"form\":\"fold\",\"count\":156,\"twist\":7}",
+      "calls": 1,
+      "triangles": 104832
+    },
+    {
+      "position": 36,
+      "byte": 56,
+      "raw": "{\"form\":\"fold\",\"count\":156,\"twist\":8}",
+      "compact": "{\"form\":\"fold\",\"count\":156,\"twist\":8}",
+      "calls": 1,
+      "triangles": 104832
+    },
+    {
+      "position": 36,
+      "byte": 57,
+      "raw": "{\"form\":\"fold\",\"count\":156,\"twist\":9}",
+      "compact": "{\"form\":\"fold\",\"count\":156,\"twist\":9}",
+      "calls": 1,
+      "triangles": 104832
+    }
+  ]
+}
